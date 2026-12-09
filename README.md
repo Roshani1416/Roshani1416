@@ -4,7 +4,7 @@
 
 ### 🌟 About Me
 
-I'm an AI/ML Engineer with a strong Data Structures & Algorithms foundation, currently pursuing my B.Tech in AI/ML at Maharaja Surajmal Institute of Technology (CGPA 9.2/10). I love building scalable, production-grade machine learning systems — from neural networks and computer vision to Generative AI and Agentic AI frameworks. I enjoy translating complex problems into efficient, well-structured code.
+I'm an AI/ML Engineer with a strong Data Structures & Algorithms foundation, currently pursuing my B.Tech in AI/ML at Maharaja Surajmal Institute of Technology (CGPA 9.2/10). I love building scalable, production-grade machine learning system  from neural networks and computer vision to Generative AI and Agentic AI frameworks. I enjoy translating complex problems into efficient, well structured code.
 
 ### 💻 Tech Stack
 
@@ -21,7 +21,7 @@ I'm an AI/ML Engineer with a strong Data Structures & Algorithms foundation, cur
 
 ### 🌱 Currently
 
-I'm currently an AI/ML Intern at **DomaiynLabs**, contributing to "Bayora" — an AI compliance & security intelligence platform — where I work on the Neural Brain knowledge layer and explore Retrieval-Augmented Generation (RAG) pipelines for regulatory and security knowledge retrieval.
+I'm currently an AI/ML Intern at **DomaiynLabs**, contributing to "Bayora" , an AI compliance & security intelligence platform , where I work on the Neural Brain knowledge layer and explore Retrieval-Augmented Generation (RAG) pipelines for regulatory and security knowledge retrieval.
 
 ### 🏆 Achievements
 
